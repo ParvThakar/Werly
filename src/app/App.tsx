@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { ShieldCheck } from "lucide-react";
 import type { ComparisonResult } from "../comparison/comparison-types";
 import { CaptureView } from "../components/capture/CaptureView";
 import { CompareView } from "../components/compare/CompareView";
@@ -168,14 +167,6 @@ export function App() {
           </>
         )}
       </main>
-
-      <footer className="werly-footer">
-        <span className="werly-footer-item">
-          <ShieldCheck size={12} strokeWidth={1.8} aria-hidden="true" />
-          Local-first
-        </span>
-        <span>Understand · Track · Build</span>
-      </footer>
     </div>
   );
 }

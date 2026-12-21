@@ -6,7 +6,7 @@ Werly is a local-first Chrome extension (Manifest V3) with a React side panel fo
 
 See [WERLY_PROJECT_GUIDE.md](./WERLY_PROJECT_GUIDE.md) for the full specification, [PRIVACY.md](./PRIVACY.md) for the privacy model, and [RELEASE_CHECKLIST.md](./RELEASE_CHECKLIST.md) for release verification status.
 
-## Implemented Phases (v1.0.0)
+## Implemented Features
 
 1. **Extension Foundation & Side Panel** — Manifest V3 (`sidePanel`, `activeTab`, `scripting`), stateless service worker, dark-neutral responsive side-panel shell.
 2. **Website Capture Engine** — Visible-viewport PNG screenshots, bounded privacy-safe DOM & computed style extraction (`800` elements, depth `24`), runtime `Snapshot` validation, partial-capture warnings.

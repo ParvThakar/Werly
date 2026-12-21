@@ -21,21 +21,18 @@ export function AppHeader({ onOpenExport }: AppHeaderProps) {
         </span>
         <span className="werly-brand-name">Werly</span>
       </div>
-      <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-        {onOpenExport && (
-          <button
-            type="button"
-            className="werly-button"
-            style={{ padding: "3px 8px", fontSize: 11 }}
-            onClick={onOpenExport}
-            title="Export coding-agent handoff package"
-          >
-            <Download size={12} strokeWidth={1.8} aria-hidden="true" />
-            Export
-          </button>
-        )}
-        <span className="werly-header-meta">v1.0.0</span>
-      </div>
+      {onOpenExport && (
+        <button
+          type="button"
+          className="werly-button"
+          style={{ padding: "3px 8px", fontSize: 11 }}
+          onClick={onOpenExport}
+          title="Export coding-agent handoff package"
+        >
+          <Download size={12} strokeWidth={1.8} aria-hidden="true" />
+          Export
+        </button>
+      )}
     </header>
   );
 }

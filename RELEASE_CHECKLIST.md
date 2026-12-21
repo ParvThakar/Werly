@@ -1,4 +1,4 @@
-# Werly — Release Readiness Checklist (v1.0.0)
+# Werly — Release Readiness Checklist
 
 Aligned with `WERLY_PROJECT_GUIDE.md` Section 17.
 
@@ -6,7 +6,7 @@ Aligned with `WERLY_PROJECT_GUIDE.md` Section 17.
 - [x] Manifest is valid Manifest V3 (`public/manifest.json`).
 - [x] Production build outputs expected files in `dist/`.
 - [x] Supported Chrome version documented (`minimum_chrome_version: "116"`).
-- [x] Extension name, description, icons (`16/32/48/128`), and version (`1.0.0`) configured.
+- [x] Extension name, description, icons (`16/32/48/128`), and manifest version configured.
 - [ ] Manual load check in Chrome (`chrome://extensions` → Load unpacked `dist/`).
 
 ## Product Behavior
