@@ -11,7 +11,7 @@ Aligned with `WERLY_PROJECT_GUIDE.md` Section 17.
 
 ## Product Behavior
 - [x] Phase 1: Side-panel shell, navigation, active-tab display.
-- [x] Phase 2: Bounded viewport capture, DOM/style extraction, snapshot schema & validator.
+- [x] Phase 2: Bounded viewport & full-page capture, DOM/style extraction, snapshot schema & validator.
 - [x] Phase 3: Versioned IndexedDB storage, screenshot Blobs, Library grouping/search/sort/delete confirmation.
 - [x] Phase 4: Multi-signal structural diff, pixel diff, side-by-side / overlay / diff modes, highlight overlay.
 - [x] Phase 5: Design token extraction, observed/normalized/inferred labeling, structure tree, SVG wireframe + inspector.
@@ -22,7 +22,7 @@ Aligned with `WERLY_PROJECT_GUIDE.md` Section 17.
 ## Privacy & Security
 - [x] Form/password/editable values excluded during extraction and normalized safely.
 - [x] No cookies, auth tokens, or browser storage collected.
-- [x] Minimal permissions (`sidePanel`, `activeTab`, `scripting`); no `<all_urls>` or `host_permissions`.
+- [x] Required permissions only (`sidePanel`, `activeTab`, `scripting`, `tabs`, `host_permissions: ["<all_urls>"]`) for persistent side-panel capture and active-tab tracking; documented in `PRIVACY.md` and `STORE_PACKAGING.md`.
 - [x] No embedded AI API keys or hidden external transmission.
 - [x] SVG wireframe escapes untrusted text; ZIP writer blocks path traversal.
 - [x] Draft `PRIVACY.md` matches actual behavior.

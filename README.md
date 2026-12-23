@@ -8,7 +8,7 @@ See [WERLY_PROJECT_GUIDE.md](./WERLY_PROJECT_GUIDE.md) for the full specificatio
 
 ## Implemented Features
 
-1. **Extension Foundation & Side Panel** — Manifest V3 (`sidePanel`, `activeTab`, `scripting`), stateless service worker, dark-neutral responsive side-panel shell.
+1. **Extension Foundation & Side Panel** — Manifest V3 (`sidePanel`, `activeTab`, `scripting`, `tabs`, `host_permissions: ["<all_urls>"]`), stateless service worker, dark-neutral responsive side-panel shell.
 2. **Website Capture Engine** — Visible-viewport PNG screenshots, bounded privacy-safe DOM & computed style extraction (`800` elements, depth `24`), runtime `Snapshot` validation, partial-capture warnings.
 3. **IndexedDB & Website Library** — Versioned IndexedDB (`werly_local_db`), binary `Blob` screenshot storage, domain grouping, search, sort, detail inspection, and confirmed deletion (cleans up snapshot + Blob atomically).
 4. **Website Version Comparison** — Multi-signal element matching with confidence/ambiguity scoring, `added`/`removed`/`modified`/`moved`/`resized` diffing, pixel-level diff with noise threshold, **Side-by-side / Overlay / Visual diff** modes, highlight overlay, and viewport compatibility warnings.
@@ -47,14 +47,14 @@ npm test               # Vitest unit & privacy audit suite
    - Edge: `edge://extensions`
    - Brave: `brave://extensions`
 3. Enable **Developer mode**.
-4. Click **Load unpacked** and select `d:\Parv(D)\Werly\dist`.
+4. Click **Load unpacked** and select `Werly/dist`.
 5. Open a normal `http://` or `https://` website and click the **Werly** toolbar icon.
 
 ### Mozilla Firefox (128+)
 1. Run `npm run build:firefox`.
 2. Open `about:debugging#/runtime/this-firefox`.
 3. Click **Load Temporary Add-on…**.
-4. Select `d:\Parv(D)\Werly\dist-firefox\manifest.json`.
+4. Select `Werly/dist-firefox/manifest.json`.
 5. Open a normal `http://` or `https://` website and click the **Werly** toolbar icon (or toggle the Werly sidebar).
 
 ## Permissions & Privacy
